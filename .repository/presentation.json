@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Desktop text-to-speech app using local system voices.",
+  "icon": "icon.png"
+}
